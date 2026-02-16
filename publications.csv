@@ -1,0 +1,4 @@
+tag,pin,author,doi,journal,pages,title,venue,year
+@InPROCEEDINGS,comsnets22,"Arani Bhattacharya, Abhishek Maji","10.1109/COMSNETS53615.2022.9668385",,,"Fast Efficient Online Selection of Sensors for Transmitter Localization","International Conference on Communication Systems \& Networks","2022"
+@InPROCEEDINGS,dyspan21,"Arani Bhattacharya, Abhishek Maji","10.1109/DySPAN53946.2021.9677290",,,"A Gaussian Process Based Technique of Efficient Sensor Selection for Transmitter Localization","IEEE International Symposium on Dynamic Spectrum Access Networks","2021"
+@ARTICLE,10720025,"Saswati Paramita, Arani Bhattacharya, Rizwana Ahmad, Vivek Ashok Bohara, Anand Srivastava","10.1109/TVT.2024.3477310","IEEE Transactions on Vehicular Technology","1-13","Flow-based Rate Maximization for Link Aggregation Enabled Hybrid LiFi-WiFi Network",,"2024"
